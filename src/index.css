@@ -1,1 +1,46 @@
 @import "tailwindcss";
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #f4f2f1;
+  background: #090a0f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --bg: #090a0f;
+  --panel: #101116;
+  --panel-raised: #15161d;
+  --line: rgba(255, 255, 255, .075);
+  --muted: #898990;
+  --soft: #b0adb0;
+  --red: #ec4b4b;
+  --red-bright: #ff5e57;
+  --serif: Georgia, "Times New Roman", serif;
+}
+* { 
+    box-sizing: border-box;
+ }
+html {
+     min-width: 320px; scroll-behavior: smooth; background: var(--bg);
+     }
+body {
+     margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg);
+     }
+button, input, select { 
+    font: inherit;
+ }
+button, a {
+     -webkit-tap-highlight-color: transparent;
+     }
+button {
+     color: inherit;
+     }
+a {
+     color: inherit; text-decoration: none;
+     }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+     outline: 2px solid #ff736d; outline-offset: 3px; 
+    }
+::selection {
+     color: #fff; background: rgba(236, 75, 75, .45);
+     }
