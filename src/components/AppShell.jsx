@@ -2,7 +2,7 @@
 
 const AppShell = () => {
   return (
-    <div>AppShell</div>
+    <div>AppShells</div>
   )
 }
 
